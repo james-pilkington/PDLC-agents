@@ -1,0 +1,93 @@
+[
+  {
+    "name": "TaskTrack: A Web App for Infrequent Household Tasks",
+    "vision": "To simplify the management of infrequent household tasks by providing timely reminders and easy task tracking, ensuring no important task is forgotten.",
+    "target_audience": "Homeowners and renters who need assistance in organizing and remembering semi-annual or yearly household tasks.",
+    "technical_constraints": [
+      "Must be a Web Application using HTML, CSS, and JavaScript.",
+      "Must utilize LocalStorage or simple APIs for data persistence.",
+      "Must be buildable within 24 hours."
+    ],
+    "styling": {
+      "theme": "Light",
+      "primary_color": "#4A90E2",
+      "font": "Arial"
+    },
+    "features": [
+      {
+        "name": "Task Creation and Management",
+        "user_story": "As a user, I want to create and manage a list of infrequent tasks, so that I can easily keep track of what needs to be done.",
+        "acceptance_criteria": [
+          "Users can add a new task with a name, frequency, and next due date.",
+          "Users can edit or delete existing tasks."
+        ],
+        "id": "f_001",
+        "status": "deployed"
+      },
+      {
+        "name": "Reminders and Notifications",
+        "user_story": "As a user, I want to receive reminders about upcoming tasks, so that I do not forget to complete them.",
+        "acceptance_criteria": [
+          "Users receive a browser notification a week before a task is due.",
+          "Users can dismiss or snooze notifications."
+        ],
+        "id": "f_002",
+        "status": "draft"
+      },
+      {
+        "name": "Task Completion History",
+        "user_story": "As a user, I want to see a history of completed tasks, so that I can track what has been done and when.",
+        "acceptance_criteria": [
+          "Users can view a list of all completed tasks with dates.",
+          "Completed tasks are automatically archived for future reference."
+        ],
+        "id": "f_003",
+        "status": "deployed"
+      },
+      {
+        "name": "Sub-task Management",
+        "user_story": "As a user, I want to break down my tasks into smaller sub-tasks, so that I can manage and track the progress of complex tasks more effectively.",
+        "acceptance_criteria": [
+          "Users can create and name sub-tasks under a main task.",
+          "Sub-tasks can be marked as completed or pending."
+        ],
+        "id": "f_004",
+        "status": "draft"
+      },
+      {
+        "name": "Priority Setting",
+        "user_story": "As a user, I want to set priorities for my tasks, so that I can focus on what is more urgent.",
+        "acceptance_criteria": [
+          "Users can assign priority levels to tasks (e.g., high, medium, low).",
+          "Tasks are visually differentiated based on priority."
+        ],
+        "id": "f_005",
+        "status": "pending"
+      },
+      {
+        "name": "Calendar Integration",
+        "user_story": "As a user, I want to integrate my tasks with my calendar, so that I can see all my commitments in one place.",
+        "acceptance_criteria": [
+          "Tasks can be synced with popular calendar apps (e.g., Google Calendar).",
+          "Calendar view allows users to see the tasks scheduled for each day."
+        ],
+        "id": "f_006",
+        "status": "draft"
+      },
+      {
+        "name": "Collaboration Options",
+        "user_story": "As a user, I want to share certain tasks with household members or roommates to enhance collaboration.",
+        "acceptance_criteria": [
+          "Users can share a task with others via email or a link.",
+          "Shared tasks can include comments for better communication."
+        ],
+        "id": "f_007",
+        "status": "draft"
+      }
+    ],
+    "id": "p_001",
+    "status": "live",
+    "live_url": "https://kaleidoscopic-torrone-21817f.netlify.app",
+    "netlify_site_id": "0db5415e-b64f-4d2c-ab22-ba3bf04f438c"
+  }
+]
